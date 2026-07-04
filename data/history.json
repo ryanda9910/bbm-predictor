@@ -1,0 +1,151 @@
+{
+ "_note": "Rp/L, Jakarta, effective month. Sourced from Indonesian news on Pertamina 2026 non-subsidi adjustments (kompas.com, cnbcindonesia.com, investortrust.id, money.kompas.com). 'verified' = explicitly reported; 'carried' = price was held (reported as unchanged) so carried forward. Context: world oil spiked from ~28 Feb 2026 (Israel–Iran war); Pertamina HELD Pertamax/Green at Mar levels through May, then raised on 10 Jun (mid-month). Other fuels jumped 18 Apr.",
+ "Pertamax (RON 92)": [
+  {
+   "month": "2026-01",
+   "price": 11800,
+   "verified": true
+  },
+  {
+   "month": "2026-02",
+   "price": 11800,
+   "verified": true
+  },
+  {
+   "month": "2026-03",
+   "price": 12300,
+   "verified": true
+  },
+  {
+   "month": "2026-04",
+   "price": 12300,
+   "carried": true
+  },
+  {
+   "month": "2026-05",
+   "price": 12300,
+   "carried": true
+  },
+  {
+   "month": "2026-06",
+   "price": 16250,
+   "verified": true
+  },
+  {
+   "month": "2026-07",
+   "price": 16250,
+   "verified": true
+  }
+ ],
+ "Pertamax Green (RON 95)": [
+  {
+   "month": "2026-01",
+   "price": 12450,
+   "verified": true
+  },
+  {
+   "month": "2026-02",
+   "price": 12450,
+   "verified": true
+  },
+  {
+   "month": "2026-03",
+   "price": 12900,
+   "verified": true
+  },
+  {
+   "month": "2026-04",
+   "price": 12900,
+   "carried": true
+  },
+  {
+   "month": "2026-05",
+   "price": 12900,
+   "carried": true
+  },
+  {
+   "month": "2026-06",
+   "price": 17000,
+   "verified": true
+  },
+  {
+   "month": "2026-07",
+   "price": 17000,
+   "verified": true
+  }
+ ],
+ "Pertamax Turbo (RON 98)": [
+  {
+   "month": "2026-01",
+   "price": 13100,
+   "carried": true
+  },
+  {
+   "month": "2026-02",
+   "price": 13100,
+   "carried": true
+  },
+  {
+   "month": "2026-03",
+   "price": 13100,
+   "verified": true
+  },
+  {
+   "month": "2026-04",
+   "price": 19400,
+   "verified": true
+  },
+  {
+   "month": "2026-05",
+   "price": 19900,
+   "verified": true
+  },
+  {
+   "month": "2026-06",
+   "price": 20750,
+   "verified": true
+  },
+  {
+   "month": "2026-07",
+   "price": 19300,
+   "verified": true
+  }
+ ],
+ "Dexlite (CN 51)": [
+  {
+   "month": "2026-01",
+   "price": 14200,
+   "carried": true
+  },
+  {
+   "month": "2026-02",
+   "price": 14200,
+   "carried": true
+  },
+  {
+   "month": "2026-03",
+   "price": 14200,
+   "verified": true
+  },
+  {
+   "month": "2026-04",
+   "price": 23600,
+   "verified": true
+  },
+  {
+   "month": "2026-05",
+   "price": 26000,
+   "verified": true
+  },
+  {
+   "month": "2026-06",
+   "price": 23000,
+   "verified": true
+  },
+  {
+   "month": "2026-07",
+   "price": 19700,
+   "verified": true
+  }
+ ]
+}

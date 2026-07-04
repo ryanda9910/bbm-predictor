@@ -1,0 +1,20 @@
+{
+  "_note": "Indonesia state-fiscal context for the subsidy-strain gauge. Sourced from 2026 reporting (kompas/kontan/babelinsight). Update as new APBN data lands.",
+  "as_of": "2026-03",
+  "energy_subsidy_compensation_realization_T": 118.7,
+  "pct_of_apbn_allocation": 26.6,
+  "subsidy_T": 52.5,
+  "compensation_T": 66.5,
+  "budget_deficit_pct": 2.9,
+  "crude_usd_bbl": 100,
+  "oil_sensitivity_rp_per_usd_T": 6.7,
+  "commitment": "Govt + ESDM: no Pertalite/Biosolar price increase until end-2026",
+  "measures": [
+    "50 L/day purchase cap on Pertalite & Solar (Apr–May 2026)",
+    "CC-based vehicle eligibility restriction (~10–15% volume saving)"
+  ],
+  "subsidized": {
+    "Pertalite (RON 90)": {"price": 10000, "ref": "Pertamax (RON 92)"},
+    "Biosolar (CN 48)":  {"price": 6800,  "ref": "Dexlite (CN 51)"}
+  }
+}
